@@ -1,0 +1,9 @@
+Q1: It means that nothing updates unless theres a real change meaning if you do the same thing twice 
+it wont overwrite anything unless theres a changed. This was proved when the playbook ran twice. 
+First time alot at changed the second time only oks with changed being = 0 at the bottom
+Q2: Ping failed because the bootstrap command is what ensured everything needed was installed 
+and functuonal. In this case it was python which needed to be installed on the system which is 
+why without it the ping didnt work.
+Q3: Because the second time everything was already working and didnt need to run again. The only way 
+it would run is if there was a change to activate the handler but since everything was ok 
+and 0 changes nothing ran
